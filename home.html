@@ -1,0 +1,26 @@
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-container">
+    <h2>Berhasil login!!!</h2>
+    <p>anda telah login.</p>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <script>
+    // Cek apakah user sudah login
+    if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "index.html";
+    }
+
+    function logout() {
+      localStorage.removeItem("isLoggedIn");
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
+</html>
